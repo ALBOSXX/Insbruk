@@ -1,0 +1,228 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans", sans-serif;
+}
+
+/* для каждого элемента */
+*{ 
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+header{
+    display: flex;
+    padding-top: 10px;
+}
+
+.main-menu{
+    flex-grow: 1;
+}
+
+.main-menu-list{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.main-menu-list a{
+    font-size: 30px;
+    color: #2a3d8f;
+    line-height: 41px;
+}
+
+.main-menu-list a:hover{
+    color: #3893cc;
+}
+
+.container{
+    width: 1200px;
+    margin: auto;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 35px 0;
+    color: #000;
+}
+
+.footer-wrapper{
+    background-color: #b5d4c5;
+}
+
+.hashtag{
+    margin: 0;
+    padding: 0;
+    font-size: 21px;
+    line-height: 26px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.footer-social{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.social-button{
+    margin: 0 10px;
+}
+
+.copyright{
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 26px;
+    font-weight: 400;
+}
+
+.slogan{
+    height: 558px;
+    background-color: #dbe8f7;
+    background-image: url(img/innsbruck1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.slogan h1{
+    margin: 0;
+    padding-top: 240px;
+    font-size: 60px;
+    line-height: 85px;
+    color: #fff;
+}
+
+h2{
+    color: #2a3d8f;
+    font-size: 36px;
+    line-height: 49px;
+}
+
+h3{
+    font-size: 30px;
+    line-height: 41px;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-numbers-list{
+    margin: 0%;
+    padding: 0;
+    list-style: none;
+    padding-left: 20px;
+}
+
+.about-numbers-list li::before{
+    content: "✓";
+    margin-right: 3px;
+}
+
+.marketing{
+    display: flex;
+    flex-direction: column;
+    background-image: url(img/skier.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center right;
+    width: 30%;
+}
+
+.marketing p{
+    margin: 0;
+    padding: 5px;
+    text-transform: uppercase;
+    font-size: 2vw;
+    line-height: 33px;
+}
+
+.marketing a{
+    text-transform: uppercase;
+    display: inline-block;
+    margin-top: 60px;
+    padding: 5px 10px;
+    background-color: #fff;
+    opacity: 0.7;
+    align-self: flex-end;
+    color: #000;
+}
+
+.about-weather-graph{
+    border: 1px solid #c0c0c0;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+figcaption{
+    font-size: 22px;
+    line-height: 33px;
+    background-color: #888;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+}
+
+.gallery-list{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.gallery-item{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 10px;
+    align-items: center;
+    min-height: 256px;
+    text-align: center;
+    color: #fff;
+    background-color: #b5d4c5;
+}
+
+.gallery-item h3{
+    text-transform: uppercase;
+    padding: 45px 59px 60px;
+    width: 400px;
+}
+
+.transfer{
+    border-collapse: collapse;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+thead{
+    background-color: rgb(32, 46, 92);
+    color: #fff;
+}
+
+th, td{
+    border: solid 1px #333;
+    padding: 5px;
+    text-align: center;
+}
+
+td{
+    background-color: #f1f1f1;
+}
+
+tr:nth-child(2n) td{
+    background-color: #ccccf1;
+}
+
